@@ -78,12 +78,13 @@ For each knowledge point, identify different exam question types.
 
 If a question requires a visual, generate the visual.
 
-Use:
-- TikZ for geometry, visual models, labelled diagrams;
-- pgfplots for graphs;
-- circuitikz for circuits;
-- chemfig or mhchem for chemistry;
-- tables for data interpretation.
+Choose the tool based on image type:
+- **几何图像（几何图形、坐标几何、立体几何）** → GeoGebra，导出 PDF 引入；
+- **函数图像（函数曲线、导数图、数据分析图）** → Python（matplotlib），导出 PDF 引入；
+- **流程图（知识结构、实验步骤、概念关系）** → TikZ 直接绘制；
+- **电路图** → circuitikz；
+- **化学结构** → chemfig 或 mhchem；
+- **数据表** → LaTeX booktabs 表格。
 
 Do not use purely text descriptions when a diagram is necessary.
 

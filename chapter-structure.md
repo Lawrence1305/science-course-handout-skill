@@ -30,13 +30,13 @@ Each major knowledge point should include:
 
 1. concise explanation;
 2. intuitive visual or numerical interpretation;
-3. diagram, graph, model, table, or worked layout when helpful;
+3. diagram, graph, model, table, or worked layout when helpful (几何→GeoGebra, 函数→Python, 流程图→TikZ);
 4. exam relevance;
 5. common misconception where useful.
 
 The explanation must be simple, direct, and classroom-friendly.
 
-**Prefer:** diagrams, graphs, geometric interpretation, number lines, tables, visual models, step-by-step transformation.
+**Prefer:** diagrams (几何→GeoGebra, 函数→Python, 流程图→TikZ), graphs, geometric interpretation, number lines, tables, visual models, step-by-step transformation.
 
 **Avoid:** overly abstract definitions without examples, long text-only explanations when a visual would be clearer, unnecessary university-level detail unless requested.
 
@@ -79,7 +79,7 @@ Homework must:
 2. cover all key knowledge points in the chapter;
 3. include a mix of routine, application, and exam-style questions;
 4. be completable by an average student within 2 hours;
-5. include diagrams using LaTeX drawing tools when diagrams are required.
+5. include diagrams using the correct tool for the image type when diagrams are required (几何→GeoGebra, 函数→Python, 流程图→TikZ).
 
 - **Student version:** questions only; no answers.
 - **Teacher version:** full solutions and answers.
