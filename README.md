@@ -8,7 +8,7 @@ A [Claude Code](https://claude.ai/code) skill for creating structured science co
 - **Bilingual support** — English-only, Chinese-only, or Chinese-English bilingual modes
 - **Exam-aligned** — all questions strictly match the target exam's style, difficulty, and command words
 - **Chapter-based architecture** — each chapter as a standalone `.tex` source file
-- **Rich visuals** — TikZ, pgfplots, circuitikz, chemfig for diagrams, graphs, circuits, and chemical structures
+- **Rich visuals** — matplotlib (Python) for all scientific diagrams, graphs, circuits, chemical structures, and flowcharts
 - **Formula & vocabulary chapter** — auto-generated summary of key formulae, definitions, and academic vocabulary
 
 ## Quick Start
@@ -52,7 +52,7 @@ Year 10 students, 2 hours per chapter. Generate the chapter plan first.
 | `workflow.md` | 7-stage production pipeline (intake → output) |
 | `syllabus-intake.md` | 10 mandatory questions to collect before generation |
 | `chapter-structure.md` | Fixed 7-section chapter format |
-| `latex-style-guide.md` | XeLaTeX, Microsoft YaHei, 12pt, 1.5x line spacing, TikZ/pgfplots |
+| `latex-style-guide.md` | XeLaTeX, Microsoft YaHei, 12pt, 1.5x line spacing, matplotlib |
 | `assessment-alignment.md` | Question difficulty and style aligned to target exam |
 | `language-policy.md` | English / Chinese / bilingual mode rules |
 | `student-teacher-version-rules.md` | `\ifteacher` boolean switch for answer visibility |
@@ -66,7 +66,7 @@ Year 10 students, 2 hours per chapter. Generate the chapter plan first.
 - **Chinese font:** Microsoft YaHei
 - **Math:** `amsmath`, `mathtools`, `physics`, `siunitx`
 - **Boxes:** `tcolorbox` (8 color-coded educational box styles)
-- **Graphics:** TikZ, `pgfplots`, `circuitikz`, `chemfig`, `mhchem`
+- **Graphics:** matplotlib (Python) for all scientific images, `graphicx` for inclusion in LaTeX
 - **Version control:** `\ifteacher` boolean — `\teacherfalse` (student) / `\teachertrue` (teacher)
 
 ## Chapter Structure

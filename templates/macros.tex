@@ -32,24 +32,9 @@
 \usepackage{titlesec}
 \usepackage{ifthen}
 
-\usepackage{tikz}
-\usepackage{pgfplots}
-\pgfplotsset{compat=1.18}
-\usetikzlibrary{
-  arrows.meta,
-  calc,
-  angles,
-  quotes,
-  intersections,
-  decorations.pathreplacing,
-  positioning,
-  shapes.geometric
-}
-
-% Optional subject-specific packages.
-\usepackage{circuitikz}
-\usepackage{chemfig}
-\usepackage[version=4]{mhchem}
+% All scientific images are generated with Python (matplotlib)
+% and included via \includegraphics from the figures/ directory.
+% No LaTeX-native drawing packages (TikZ, pgfplots, circuitikz, chemfig) are needed.
 
 % =========================
 % Page Setup

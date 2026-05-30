@@ -74,7 +74,7 @@ The final project should include:
 - Do not invent exam requirements when a target exam specification is provided.
 - Do not make questions easier or harder than the target exam standard unless the user asks for differentiation.
 - Do not replace necessary diagrams with long text descriptions.
-- 图像按类型选择工具：几何图像用 GeoGebra，函数图像用 Python，流程图用 TikZ，电路图用 circuitikz，化学结构用 chemfig。
+- 所有理科学科图像（几何图形、函数图像、流程图、电路图、化学结构、实验装置图等）统一使用 Python（matplotlib）绘制，导出为 PDF 或 PNG，再通过 `\includegraphics` 引入 LaTeX。
 - Use concise, direct, and visually intuitive explanations.
 - Prefer graphical reasoning, number lines, diagrams, tables, charts, and visual models when suitable.
 - All generated problems must have complete solutions in the teacher version.
@@ -95,7 +95,7 @@ Before finalising any chapter, verify:
 9. Teacher version includes complete solutions for all questions.
 10. Homework can be completed by an average student within 2 hours.
 11. The difficulty matches the target exam standard.
-12. 图像按类型使用正确工具生成（几何→GeoGebra，函数→Python，流程图→TikZ）。
+12. 所有图像统一使用 matplotlib 生成。
 13. Language mode is followed consistently.
 14. The final formula and key knowledge chapter is included.
 15. Bilingual vocabulary lists are included when bilingual mode is selected.
